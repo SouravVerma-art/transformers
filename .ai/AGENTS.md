@@ -6,7 +6,7 @@
 - Many tests are marked as 'slow' and skipped by default in the CI. To run them, use: `RUN_SLOW=1 pytest ...`
 
 `make style` or `make fix-repo` should be run as the final step before opening a PR.
-
+ 
 ## Local agent setup
 
 - Hosted review agents should discover this guidance from the committed root `AGENTS.md` / `CLAUDE.md` files.
